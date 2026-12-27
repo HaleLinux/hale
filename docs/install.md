@@ -96,8 +96,8 @@ door.
 | Using Memo through my own agent | Claude Code, OpenCode or Codex instead of Memo as the assistant, with everything Memo can do |
 | Decide later | Memo stays off and sends nothing |
 
-A Claude subscription follows after the first login, because Anthropic allows it only in its own program, Claude Code. Signing in to ChatGPT
-goes through an independent program that comes with Memo, not through one of OpenAI; companies may restrict such use of a subscription.
+You sign in to Claude after the first login, in Memo's window. Both subscriptions go through an independent program that comes with Memo, not
+through one of OpenAI or Anthropic; companies may restrict such use of a subscription.
 
 The newest Memo comes with the newest system. Without internet the one on the medium is used.
 

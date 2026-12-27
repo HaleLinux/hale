@@ -95,8 +95,8 @@ Yanında taşıdığın bir bilgisayar için iyi bir seçimdir. Disk parolası h
 | Memo'yu kendi yardımcımla kullanacağım | asistan olarak Memo yerine Claude Code, OpenCode ya da Codex; Memo'nun yapabildiği her şeyle |
 | Sonra karar ver | Memo kapalı kalır, hiçbir yere bir şey göndermez |
 
-Claude aboneliğiyle giriş ilk oturumdan sonra yapılır, çünkü Anthropic aboneliğe yalnızca kendi programı Claude Code'da izin veriyor. ChatGPT'ye giriş
-OpenAI'ın değil, Memo'yla gelen bağımsız bir programın üzerinden yapılır; şirketler aboneliklerinin böyle kullanılmasını kısıtlayabilir.
+Claude'a ilk oturumdan sonra Memo'nun penceresinden girersin. İki abonelik de OpenAI'ın ya da Anthropic'in değil, Memo'yla gelen bağımsız bir programın
+üzerinden çalışır; şirketler aboneliklerinin böyle kullanılmasını kısıtlayabilir.
 
 En yeni Memo, en yeni sistemle birlikte gelir. İnternet yoksa kurulum ortamındaki kullanılır.
 
