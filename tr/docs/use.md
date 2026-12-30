@@ -120,8 +120,8 @@ Komut alanına "Hale" yaz.
 | Sayfa | |
 |---|---|
 | Durum | her şey yolunda mı; sürüm, boş yer, bellek, güvenlik duvarı |
+| Temalar | masaüstleri, kendi tasarımların, gece ve gündüz, son değişiklikler, varsayılana dönüş |
 | Güncellemeler | çalışan, sıradaki ve önceki sürüm |
-| Görünüm | hazır tasarımlar, gece ve gündüz, son değişiklikler, varsayılana dönüş |
 | Memo | Memo'nun ne kadar serbest olduğu; tek anahtarla sisteme erişimini hemen kesersin |
 | Geçmiş | yapılan her şey |
 | Yardım | bir sorun için rapor hazırlar; önce sen okursun, hiçbir yere gönderilmez |

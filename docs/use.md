@@ -121,8 +121,8 @@ Type "Hale" into the command field.
 | Page | |
 |---|---|
 | Status | is everything fine, version, space, memory, firewall |
+| Themes | the desktops, your own designs, night and day, the last changes, back to the default |
 | Updates | the version that runs, the next and the previous one |
-| Look | ready designs, night and day, the last changes, back to the default |
 | Memo | how much Memo may do; one switch takes its access to the system away at once |
 | History | everything that was done |
 | Help | makes a report about a problem; you read it first, and it is sent nowhere |

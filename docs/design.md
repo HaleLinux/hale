@@ -4,7 +4,7 @@
 
 ## Three desktops
 
-You choose one while installing, and change it whenever you like: Hale Center, *Look*, one click. Each has a light and a dark side
+You choose one while installing, and change it whenever you like: Hale Center, *Themes*, one click. Each has a light and a dark side
 and wallpapers of its own.
 
 | | |
@@ -42,15 +42,15 @@ The result is not an exact copy; Memo says what was not possible.
 
 ## Ready designs
 
-Hale Center, *Look*, has two lists side by side: **Your designs** and **Hale's**. Hale's are the desktops above and eight sets of
-colours, from the pastel Lavanta to the green on black of Fosfor.
+Hale Center, *Themes*, has everything on one page: **Your designs**, **The themes of Hale**, which are the desktops above, and
+**Choose colours**, eight sets from the pastel Lavender to the green on black of Phosphor. Those belong to the desktop *Horizon*.
 
-When you like what you and Memo made, press *Save* and give it a name. From then on it is one click away, like the others.
+When you like what you and Memo made, press *Save this design* and give it a name. From then on it is one click away, like the others.
 
 ## Going back
 
-* **The last change:** say "undo that", or choose it from the list on the page *Look*.
-* **Everything:** Hale Center, *Look*, back to the default. It first shows what will be lost and then wants another button to be held.
+* **The last change:** say "undo that", or choose it from the list on the page *Themes*.
+* **Everything:** Hale Center, *Themes*, back to the default. It first shows what will be lost and then wants another button to be held.
   There is no key for it, so that it never happens by accident. Right afterwards you can take that back as well.
 
 ## Updates keep your design

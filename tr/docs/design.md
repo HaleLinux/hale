@@ -4,7 +4,7 @@
 
 ## Üç masaüstü
 
-Birini kurarken seçersin, istediğin zaman değiştirirsin: Hale Merkezi, *Görünüm*, tek tık. Her birinin açık ve koyu hâli, kendi
+Birini kurarken seçersin, istediğin zaman değiştirirsin: Hale Merkezi, *Temalar*, tek tık. Her birinin açık ve koyu hâli, kendi
 duvar kâğıtları var.
 
 | | |
@@ -42,15 +42,15 @@ yapılamayan kısmı Memo söyler.
 
 ## Hazır tasarımlar
 
-Hale Merkezi'nin *Görünüm* sayfasında iki liste yan yanadır: **Senin tasarımların** ve **Hale'nin temaları**. Hale'ninkiler yukarıdaki
-masaüstleri ve sekiz renk takımıdır: Lavanta, Plak, Kağıt, Cam, Fosfor, Kutup, Gün batımı ve Nane.
+Hale Merkezi'nin *Temalar* sayfasında hepsi bir aradadır: **Senin tasarımların**, **Hale'nin temaları** (yukarıdaki masaüstleri) ve
+**Renk seç**: Lavanta, Plak, Kağıt, Cam, Fosfor, Kutup, Gün batımı ve Nane. Bu renkler *Ufuk* masaüstünündür.
 
-Memo ile yaptığın bir tasarımı beğenince *Kaydet*'e basıp ad verirsin. Artık o da ötekiler gibi bir tık uzağındadır.
+Memo ile yaptığın bir tasarımı beğenince *Bu tasarımı kaydet*'e basıp ad verirsin. Artık o da ötekiler gibi bir tık uzağındadır.
 
 ## Geri dönmek
 
-* **Son değişikliği:** "geri al" de ya da *Görünüm* sayfasındaki listeden seç.
-* **Her şeyi:** Hale Merkezi, *Görünüm*, varsayılana dön. Önce neyin gideceğini gösterir, sonra ayrı bir düğmeyi basılı tutmanı ister.
+* **Son değişikliği:** "geri al" de ya da *Temalar* sayfasındaki listeden seç.
+* **Her şeyi:** Hale Merkezi, *Temalar*, varsayılana dön. Önce neyin gideceğini gösterir, sonra ayrı bir düğmeyi basılı tutmanı ister.
   Bunun bir kısayolu yoktur, yanlışlıkla olmasın diye. Hemen ardından bundan da vazgeçebilirsin.
 
 ## Güncellemeler tasarımını bozmaz
