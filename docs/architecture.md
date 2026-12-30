@@ -16,7 +16,7 @@ This is the map. The exact interfaces are in one place only:
 | Assistant | Memo, as a service of the person |
 | Applications | Flatpak from Flathub |
 
-Hale's own programs are written in Go and Rust. QML, shell and C are used where Plasma, the build and the kernel need
+Hale's own programs are written in Go and Rust. QML, C++, shell and C are used where Plasma, the build and the kernel need
 them.
 
 ## From the switch to the desktop
@@ -63,6 +63,10 @@ trees of all parts to Fedora's packages, in the order of `image/parts.txt`, and 
 part becomes a layer of its own, so a small change is a small update. See [Building](building.md).
 
 Looks have one source as well: `brand/tokens.json` holds every colour, size and time, the others use copies of it.
+
+The three desktops are no separate programs. A *style* (`tan`, `ada`, `pano`, and `line` for the first desktop of Hale, *Horizon*) is a
+field of the person's design. `hale-design` writes the settings of KDE for it, and tells Plasma, the window frame, *Settings*, Hale Center
+and the apps, which arrange themselves anew. An update never changes the style of somebody who has one.
 
 ## Installation
 

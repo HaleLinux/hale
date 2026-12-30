@@ -6,13 +6,21 @@ Hale is a Linux for desktop and laptop computers. You write what you want in you
 assistant Memo does it, and before anything touches the system you are asked on a screen that no
 program can operate for you.
 
-A *hale* is the ring of light around the moon. That ring is the logo, the wallpaper and the state of
-the assistant: closed when all is well, open when something waits for you.
+A *hale* is the ring of light around the moon. That ring is the logo and the state of the assistant:
+closed when all is well, open when something waits for you.
 
-![The desktop by day: a pale sky, a thin bronze ring, and one line at the bottom](pictures/desktop-day.webp)
+![Tan, Hale's own desktop: your works on the left, the day as a ring in the sky](pictures/tan.webp)
+
+You choose how it looks while installing, and change it later with one click:
+
+| | |
+|---|---|
+| ![Ada: a bar at the top, a dock at the bottom](pictures/ada.webp) **Ada**, if you come from a Mac | ![Pano: a start button and a taskbar, icons on the desktop](pictures/pano.webp) **Pano**, if you come from Windows |
 
 ## What makes it different
 
+* **A desktop you already know.** Tan, Ada and Pano, each by day and by night, and as many designs of your own as you like.
+  See [Making Hale your own](docs/design.md).
 * **One field for everything.** Press Meta and type: an app, a file, a setting, or a sentence for Memo.
 * **An assistant that asks first.** Memo installs apps and changes sound or display by itself. For
   services, the firewall or an update you hold Enter for two seconds; for what cannot be undone you type your
@@ -30,7 +38,7 @@ The system speaks Turkish and English.
 
 ## Version
 
-**0.2 beta.** Updates are signed and arrive by themselves: [Updates and signing](docs/updates.md). What is new in each version is
+**1.0 beta.** Updates are signed and arrive by themselves: [Updates and signing](docs/updates.md). What is new in each version is
 under [Releases](https://github.com/HaleLinux/image/releases). Back up your files before you install it.
 
 ## What it needs
@@ -50,7 +58,7 @@ itself needs 8 GB of memory or more; without one, Memo uses a model on the inter
 |---|---|
 | [Installing](docs/install.md) | the media, the pages of the installer, next to Windows, encryption |
 | [Using Hale](docs/use.md) | command field, side panel, activity, approval screen, Hale Center, going back |
-| [Making Hale your own](docs/design.md) | by saying it, from a picture, ready designs, back to the default |
+| [Making Hale your own](docs/design.md) | the three desktops, by saying it, from a picture, saving your own, back to the default |
 | [Small apps](docs/apps.md) | Send, Free Up Space, Backup, First Steps |
 | [Memo and other agents](docs/memo.md) | what they may do, who decides, where your words go |
 | [Updates and signing](docs/updates.md) | how a new version arrives and how it is signed |
@@ -69,9 +77,9 @@ This one holds documents only. The code is kept by subject; every repository bui
 |---|---|
 | [image](https://github.com/HaleLinux/image) | the recipe of the system: Fedora's bootable base and a hand-picked Plasma |
 | [core](https://github.com/HaleLinux/core) | the services: `haled`, `hale-session`, the first start, the `hale` command; the contracts between all parts |
-| [desktop](https://github.com/HaleLinux/desktop) | sky, strip, command field, activity, calendar |
+| [desktop](https://github.com/HaleLinux/desktop) | the desktops: sky, strip, dock, command field, activity, calendar; window frame and settings |
 | [theme](https://github.com/HaleLinux/theme) | colours, window frames, lock and logout screens, KDE's settings |
-| [brand](https://github.com/HaleLinux/brand) | the visual rules, logo, icons, wallpapers, sounds |
+| [brand](https://github.com/HaleLinux/brand) | the visual rules, logo, icons, wallpapers, font, sounds |
 | [ui](https://github.com/HaleLinux/ui) | the toolkit of Hale's own screens; approval screen, login screen, password window |
 | [design](https://github.com/HaleLinux/design) | the design of a person: applies it, keeps it through updates, takes it back |
 | [apps](https://github.com/HaleLinux/apps) | Send, Free Up Space, Backup, First Steps |

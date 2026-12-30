@@ -16,7 +16,7 @@ Bu sayfa haritadır. Arayüzlerin kesin tanımı tek bir yerde durur: `core` dep
 | Yardımcı | Memo, kişinin kendi hizmeti olarak |
 | Uygulamalar | Flathub'dan Flatpak |
 
-Hale'nin kendi programları Go ve Rust ile yazılır. QML, kabuk betikleri ve C, Plasma'nın, derlemenin ve çekirdeğin gerektirdiği yerlerde
+Hale'nin kendi programları Go ve Rust ile yazılır. QML, C++, kabuk betikleri ve C, Plasma'nın, derlemenin ve çekirdeğin gerektirdiği yerlerde
 kullanılır.
 
 ## Düğmeden masaüstüne
@@ -61,6 +61,10 @@ Her depo bir *parça*dır: `make install DESTDIR=…` dosyalarını bir klasör 
 böylece küçük bir değişiklik küçük bir güncelleme demektir. Bkz. [Derleme](building.md).
 
 Görünüşün de tek kaynağı var: her rengi, boyutu ve süreyi `brand/tokens.json` tutar, öbür depolar kopyasını kullanır.
+
+Üç masaüstü ayrı ayrı programlar değildir. *Stil* (`tan`, `ada`, `pano`; Hale'nin ilk masaüstü *Ufuk* için `line`) kişinin tasarımındaki
+bir alandır. `hale-design` KDE'nin ayarlarını ona göre yazar; Plasma'ya, pencere çerçevesine, *Ayarlar*'a, Hale Merkezi'ne ve
+uygulamalara haber verir, onlar da kendini yeniden dizer. Güncelleme, stili olan kimsenin stilini değiştirmez.
 
 ## Kurulum
 

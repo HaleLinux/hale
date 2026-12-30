@@ -5,13 +5,21 @@
 Hale, masaüstü ve dizüstü bilgisayarlar için bir Linux. Ne istediğini kendi sözlerinle yazarsın, yardımcın Memo yapar.
 Sisteme dokunan bir iş olduğunda ise önce sana sorulur; hem de hiçbir programın senin yerine onay veremeyeceği bir ekranda.
 
-*Hale*, ayın çevresindeki ışık halkasıdır. Logo da duvar kâğıdı da yardımcının durumu da aynı halkadır: her şey yolundaysa
-kapalıdır, seni bekleyen bir şey varsa açılır.
+*Hale*, ayın çevresindeki ışık halkasıdır. Logo da yardımcının durumu da aynı halkadır: her şey yolundaysa kapalıdır, seni
+bekleyen bir şey varsa açılır.
 
-![Gündüz masaüstü: soluk bir gökyüzü, ince bronz bir halka, altta tek bir çizgi](../pictures/desktop-day.webp)
+![Tan, Hale'nin kendi masaüstü: solda işlerin, gökyüzünde günün halkası](../pictures/tan.webp)
+
+Nasıl görüneceğini kurarken seçersin, sonra tek tıkla değiştirirsin:
+
+| | |
+|---|---|
+| ![Ada: üstte çubuk, altta uygulamalar](../pictures/ada.webp) **Ada**, Mac'ten geliyorsan | ![Pano: Başlat düğmesi, görev çubuğu, masaüstünde simgeler](../pictures/pano.webp) **Pano**, Windows'tan geliyorsan |
 
 ## Farkı ne?
 
+* **Yabancılık çekmeyeceğin bir masaüstü.** Tan, Ada ve Pano; her birinin gecesi ve gündüzü var. İstediğin kadar da kendi
+  tasarımını saklarsın: [Hale'yi kendine göre yapmak](docs/design.md).
 * **Her şey tek alandan.** Meta tuşuna bas, yazmaya başla: uygulama, dosya, ayar ya da Memo'ya bir cümle.
 * **Önce soran bir yardımcı.** Memo uygulama kurmayı, ses ve ekran ayarını kendi halleder. Hizmetler, güvenlik duvarı ve
   güncelleme için Enter'ı iki saniye basılı tutarsın; geri alınamayan işler için parolanı yazarsın. Ayrıntısı:
@@ -29,7 +37,7 @@ Sistem Türkçe ve İngilizce konuşur.
 
 ## Sürüm
 
-**0.2 beta.** Güncellemeler imzalıdır ve kendiliğinden gelir: [Güncellemeler ve imza](docs/updates.md). Her sürümde nelerin
+**1.0 beta.** Güncellemeler imzalıdır ve kendiliğinden gelir: [Güncellemeler ve imza](docs/updates.md). Her sürümde nelerin
 değiştiği [Releases](https://github.com/HaleLinux/image/releases) sayfasında. Kurmadan önce dosyalarını yedekle.
 
 ## Ne ister?
@@ -49,7 +57,7 @@ istersen en az 8 GB bellek gerekir; istemezsen Memo internetteki bir modeli kull
 |---|---|
 | [Kurulum](docs/install.md) | kurulum ortamları, kurulumun sayfaları, Windows'un yanına kurmak, şifreleme |
 | [Hale'yi kullanmak](docs/use.md) | komut alanı, yan panel, Akış, onay ekranı, Hale Merkezi, önceki sürüme dönmek |
-| [Hale'yi kendine göre yapmak](docs/design.md) | söyleyerek, resim göstererek, hazır tasarımlar, varsayılana dönüş |
+| [Hale'yi kendine göre yapmak](docs/design.md) | üç masaüstü, söyleyerek, resim göstererek, kendi tasarımını saklamak, varsayılana dönüş |
 | [Küçük uygulamalar](docs/apps.md) | Aktar, Yer Aç, Yedek, İlk Adımlar |
 | [Memo ve diğer yardımcılar](docs/memo.md) | neler yapabilirler, kim karar verir, yazdıkların nereye gider |
 | [Güncellemeler ve imza](docs/updates.md) | yeni sürüm nasıl gelir, nasıl imzalanır |
@@ -68,9 +76,9 @@ Bu depoda yalnızca belgeler var. Kod, konusuna göre ayrı depolarda durur; her
 |---|---|
 | [image](https://github.com/HaleLinux/image) | sistemin tarifi: Fedora'nın imaj tabanı ve özenle seçilmiş bir Plasma |
 | [core](https://github.com/HaleLinux/core) | hizmetler: `haled`, `hale-session`, ilk açılış, `hale` komutu; parçalar arasındaki sözleşme de burada |
-| [desktop](https://github.com/HaleLinux/desktop) | gökyüzü, çizgi, komut alanı, Akış, takvim |
+| [desktop](https://github.com/HaleLinux/desktop) | masaüstleri: gökyüzü, şerit, uygulama çubuğu, komut alanı, Akış, takvim; pencere çerçevesi ve Ayarlar |
 | [theme](https://github.com/HaleLinux/theme) | renkler, pencere çerçeveleri, kilit ve çıkış ekranları, KDE ayarları |
-| [brand](https://github.com/HaleLinux/brand) | görsel kurallar, logo, simgeler, duvar kâğıtları, sesler |
+| [brand](https://github.com/HaleLinux/brand) | görsel kurallar, logo, simgeler, duvar kâğıtları, yazı tipi, sesler |
 | [ui](https://github.com/HaleLinux/ui) | Hale'nin kendi ekranlarının çizim takımı; onay ekranı, giriş ekranı, parola penceresi |
 | [design](https://github.com/HaleLinux/design) | kişinin tasarımı: uygular, güncellemelerde korur, geri alır |
 | [apps](https://github.com/HaleLinux/apps) | Aktar, Yer Aç, Yedek, İlk Adımlar |
