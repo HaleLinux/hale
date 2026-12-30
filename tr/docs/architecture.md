@@ -57,7 +57,8 @@ Her parça, öbürleri yokken de ayakta kalacak biçimde yazılır: Memo olmadan
 ## Parçalar nasıl birleşir?
 
 Her depo bir *parça*dır: `make install DESTDIR=…` dosyalarını bir klasör ağacına koyar. `image` içindeki tarif, bütün parçaların ağaçlarını
-`image/parts.txt` sırasıyla Fedora paketlerinin üzerine ekler ve hangi hizmetlerin başlayacağına karar verir. Her parça ayrı bir katman olur;
+`image/parts.txt` sırasıyla Fedora paketlerinin üzerine ekler ve hangi hizmetlerin başlayacağına karar verir. Parçalardan biri olan
+`native`, `desktop` deposunda bir klasördür ve doğrudan imajın kendi paketleriyle derlenir. Her parça ayrı bir katman olur;
 böylece küçük bir değişiklik küçük bir güncelleme demektir. Bkz. [Derleme](building.md).
 
 Görünüşün de tek kaynağı var: her rengi, boyutu ve süreyi `brand/tokens.json` tutar, öbür depolar kopyasını kullanır.

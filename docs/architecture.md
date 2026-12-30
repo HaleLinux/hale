@@ -59,7 +59,8 @@ desktop still works.
 ## How the parts come together
 
 Each repository is a *part*: `make install DESTDIR=…` puts its files into a tree. The recipe in `image` adds the
-trees of all parts to Fedora's packages, in the order of `image/parts.txt`, and decides which services start. Every
+trees of all parts to Fedora's packages, in the order of `image/parts.txt`, and decides which services start. One part, `native`, is
+a folder of `desktop` and is compiled against the packages of the image itself. Every
 part becomes a layer of its own, so a small change is a small update. See [Building](building.md).
 
 Looks have one source as well: `brand/tokens.json` holds every colour, size and time, the others use copies of it.
