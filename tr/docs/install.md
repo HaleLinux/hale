@@ -46,7 +46,8 @@ Her sayfada tek soru var. Enter ilerletir, Esc geri götürür, Tab sayfanın i�
 1. **Dil ve klavye.** Tuşları deneyebileceğin bir alan ve saat dilimi de burada.
    ![Dil ve klavye](../../pictures/installer-language.webp)
    ![Aynı sayfa açık görünümde](../../pictures/installer-language-light.webp)
-2. **Görünüm**: karanlık, aydınlık ya da günün saatine göre.
+2. **Masaüstün**: Tan, Ada ya da Pano, her biri küçük bir resimle; altında koyu, açık ya da günün saatine göre. Hepsini sonradan
+   değiştirebilirsin: [Hale'yi kendine göre yapmak](design.md).
    *İnternet* sayfası yalnızca bağlantı yoksa çıkar: Wi-Fi, kablo ya da USB ile bağlanan bir telefon.
 3. **Disk.** Her diskte ne olduğunu ve ona ne olacağını görürsün. Bilgisayarda tek ve boş bir disk varsa sorulacak bir şey yoktur, sayfa
    çıkmaz; özet sayfası diski yazar, oradan değiştirebilirsin.
