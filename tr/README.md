@@ -30,7 +30,7 @@ Nasıl görüneceğini kurarken seçersin, sonra tek tıkla değiştirirsin:
 
 | | |
 |---|---|
-| ![Gece görünümünde komut alanı](../pictures/desktop-night-field.webp) Komut alanı, gece görünümü | ![Bronz onay ekranı](../pictures/approval.webp) Onay ekranı |
+| ![Komut alanında arama](../pictures/field-search.webp) Komut alanı | ![Bronz onay ekranı](../pictures/approval.webp) Onay ekranı |
 | ![Kurulumun özet sayfası](../pictures/installer-summary.webp) Kurulumdan önceki son sayfa | ![Hale Merkezi her şeyin yolunda olduğunu söylüyor](../pictures/hale-merkezi.webp) Hale Merkezi |
 
 Sistem Türkçe ve İngilizce konuşur.

@@ -31,7 +31,7 @@ You choose how it looks while installing, and change it later with one click:
 
 | | |
 |---|---|
-| ![The command field by night](pictures/desktop-night-field.webp) The command field, by night | ![The bronze approval screen](pictures/approval.webp) The approval screen |
+| ![A search in the command field](pictures/field-search.webp) The command field | ![The bronze approval screen](pictures/approval.webp) The approval screen |
 | ![Summary page of the installer](pictures/installer-summary.webp) The last page before installing | ![Hale Center says that everything is fine](pictures/hale-merkezi.webp) Hale Center |
 
 The system speaks Turkish and English.

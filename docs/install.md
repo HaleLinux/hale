@@ -48,6 +48,7 @@ before the last page.**
    ![The same page in the light look](../pictures/installer-language-light.webp)
 2. **Your desktop**: Tan, Ada or Pano, each with a small picture, and dark, light, or by the time of day. You can change all of it
    later: [Making Hale your own](design.md).
+   ![Choosing a desktop](../pictures/installer-desktop.webp)
    *Internet* follows only when there is no connection: Wi-Fi, a cable, or a phone connected with USB.
 3. **Disk.** You see what is on each disk and what will become of it. With a single, empty disk there is nothing to ask, and the page is
    left out; the summary names the disk, and there you can change it.
