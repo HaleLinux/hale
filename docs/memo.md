@@ -3,7 +3,7 @@
 *[Türkçe](../tr/docs/memo.md) · [Overview](../README.md)*
 
 Memo is the assistant of Hale. It is a project of its own (AGPL-3.0-or-later);
-[memo-package](https://github.com/Hale-Linux/memo-package) builds it for Hale with a series of patches. You do not
+[memo-package](https://github.com/HaleLinux/memo-package) builds it for Hale with a series of patches. You do not
 have to use it: when Memo is off, apps, files and settings work as usual.
 
 ## What it may do

@@ -3,7 +3,7 @@
 *[English](../../docs/architecture.md) · [Genel bakış](../README.md)*
 
 Bu sayfa haritadır. Arayüzlerin kesin tanımı tek bir yerde durur: `core` deposundaki
-[CONTRACTS.md](https://github.com/Hale-Linux/core/blob/main/CONTRACTS.md) (İngilizce).
+[CONTRACTS.md](https://github.com/HaleLinux/core/blob/main/CONTRACTS.md) (İngilizce).
 
 ## Katmanlar
 

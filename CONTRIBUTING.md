@@ -12,7 +12,7 @@ serial numbers and addresses are taken out. Read it before you attach it. Securi
 ## Where does it belong?
 
 The [map of the repositories](README.md#repositories) shows which part does what. If a change touches an interface between parts, it begins with
-[CONTRACTS.md](https://github.com/Hale-Linux/core/blob/main/CONTRACTS.md), then comes the code.
+[CONTRACTS.md](https://github.com/HaleLinux/core/blob/main/CONTRACTS.md), then comes the code.
 
 ## Rules for the code
 
@@ -32,7 +32,7 @@ person or the system, not which files were touched.
 
 * Turkish and English are written separately, not translated word by word. Say what happens. An error says what did not happen, why, and what to do.
 * No exclamation marks, no names of internal parts, no jokes. A button says what it does.
-* Colours, sizes and times come from `tokens.json` in [brand](https://github.com/Hale-Linux/brand); the five visual rules are in its README.
+* Colours, sizes and times come from `tokens.json` in [brand](https://github.com/HaleLinux/brand); the five visual rules are in its README.
 
 ## These documents
 

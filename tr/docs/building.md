@@ -3,7 +3,7 @@
 *[English](../../docs/building.md) · [Genel bakış](../README.md)*
 
 Dört adım var: makineyi hazırla, parçaları derle, imajı oluştur, kurulum ortamını oluştur. Betiklerin hepsi
-[tooling](https://github.com/Hale-Linux/tooling) deposunun `colab` klasöründe.
+[tooling](https://github.com/HaleLinux/tooling) deposunun `colab` klasöründe.
 
 ## Makine
 
@@ -28,7 +28,7 @@ Makinenin terminalinde, root olarak:
 
     mkdir -p /content/src && cd /content/src
     for name in tooling image iso brand core desktop ui theme boot terminal center guard memo-package design apps installer; do
-        git clone https://github.com/Hale-Linux/$name
+        git clone https://github.com/HaleLinux/$name
     done
     bash tooling/colab/setup.sh          # skopeo, proot, xorriso …
     bash tooling/colab/toolchains.sh     # Go, Rust, clang, Flutter

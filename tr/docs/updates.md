@@ -34,19 +34,20 @@ Ne nereden gelir?
 
 Hale'nin her şeyi: programları, masaüstü, renkler, ayarlar, duvar kâğıtları, Memo ve yeni eklenen bir uygulama. Bunların her birinin imajda kendi
 katmanı var. Yalnızca bir ayar değiştiyse yalnızca o küçük katman iner, sistemin geri kalanı yeniden inmez. Yeni sürümlerin notları
-[image](https://github.com/Hale-Linux/image/releases) deposunda durur.
+[image](https://github.com/HaleLinux/image/releases) deposunda durur.
 
 Evindeki dosyalara ve kendi değiştirdiğin ayarlara dokunulmaz.
 
 ## Yeni bir sürüm
 
-Hale üzerinde çalışanlar için: **etiket atmak sürüm çıkarmaktır.** Hale'nin herhangi bir deposunda ya da Memo'da `v1.2.3` gibi bir etiket
-gönder, kurulu her Hale onu alır.
+Hale üzerinde çalışanlar için: **etiket sürüme dönüşür.** Hale'nin herhangi bir deposunda ya da Memo'da `v1.2.3` gibi bir etiket
+gönder, *Clock* iş akışını başlat, kurulu her Hale onu alır.
 
     git tag -a v1.2.3 -m "Yenilikler" && git push origin v1.2.3
+    gh workflow run clock.yml -R HaleLinux/image
 
-1. `image` deposundaki [Clock](https://github.com/Hale-Linux/image/actions/workflows/clock.yml) iş akışı on dakikada bir yeni etiket var mı diye bakar ve
-   [Release](https://github.com/Hale-Linux/image/actions/workflows/release.yml) iş akışını başlatır.
+1. `image` deposundaki [Clock](https://github.com/HaleLinux/image/actions/workflows/clock.yml) iş akışı bir kez yeni etiket var mı diye bakar ve
+   [Release](https://github.com/HaleLinux/image/actions/workflows/release.yml) iş akışını başlatır.
 2. O da imajı en yeni etiketlerden derler ve dener. Sanal makinede hem yeni Hale açılmalı hem de yayındaki Hale onu güncelleme olarak alıp yeniden
    açılmalıdır. Ardından bir insanın yapacağı gibi kullanılır: eski bir kurulum ortamı onu kurar, kurulu bir Hale de onu hem Hale
    Merkezi'nden hem kendiliğinden alır.
@@ -54,14 +55,14 @@ gönder, kurulu her Hale onu alır.
 4. Bilgisayarlar onu yaklaşık bir saat içinde kendiliğinden bulup indirir, *Güncelleme ara* denirse hemen. Sonraki açılışta o çalışır.
 
 Etiketsiz commit kimseye ulaşmaz. Bir şey ters giderse bir kez daha denenir; yine olmazsa hiçbir şey yayımlanmaz, nedeni `image` deposuna kayıt olarak
-düşer. Bir hafta boyunca hiç etiket atılmazsa Hale yine de derlenir, çünkü Fedora o arada bir şeyler düzeltmiştir. Yeni kurulum ortamı gerekmez: var olan,
+düşer. Son sürümün üstünden bir hafta geçmişse *Clock* yeni etiket olmadan da Hale'yi derletir, çünkü Fedora o arada bir şeyler düzeltmiştir. Yeni kurulum ortamı gerekmez: var olan,
 en yeni sürümü kurar.
 
 ## İmza
 
-İmaj `ghcr.io/hale-linux/hale:45` adresindedir ve Hale'nin anahtarıyla imzalıdır.
+İmaj `ghcr.io/halelinux/hale:45` adresindedir ve Hale'nin anahtarıyla imzalıdır.
 
-* Açık anahtar [image](https://github.com/Hale-Linux/image) deposunda `signing/hale.pub` olarak durur ve imajın içindedir. `ghcr.io/hale-linux`
+* Açık anahtar [image](https://github.com/HaleLinux/image) deposunda `signing/hale.pub` olarak durur ve imajın içindedir. `ghcr.io/halelinux`
   adresinden gelen her şey bu imzayı taşımalıdır, taşımayan reddedilir.
 * 24 Aralık 2026'dan önce derlenmiş bir Hale bu kuralı bilmez, ilk güncellemesini imzaya bakmadan alır. Kural onunla birlikte gelir.
 * Denemede imzasız imaj da yabancı bir anahtarla imzalanmış olan da reddedildi.

@@ -12,7 +12,7 @@ adresler çıkarılır. Eklemeden önce oku. Güvenlik açıkları için: [SECUR
 ## Nereye ait?
 
 [Depoların haritası](README.md#depolar) hangi parçanın ne yaptığını gösterir. Değişiklik parçalar arasındaki bir arayüze dokunuyorsa önce
-[CONTRACTS.md](https://github.com/Hale-Linux/core/blob/main/CONTRACTS.md) değişir, sonra kod.
+[CONTRACTS.md](https://github.com/HaleLinux/core/blob/main/CONTRACTS.md) değişir, sonra kod.
 
 ## Kod kuralları
 
@@ -32,7 +32,7 @@ söyler.
 
 * Türkçe ve İngilizce ayrı ayrı yazılır, sözcük sözcük çevrilmez. Ne olduğunu söyle. Hata metni neyin olmadığını, nedenini ve ne yapılacağını söyler.
 * Ünlem yok, iç parçaların adı yok, şaka yok. Düğme ne yaptığını söyler.
-* Renkler, boyutlar ve süreler [brand](https://github.com/Hale-Linux/brand) deposundaki `tokens.json` dosyasından gelir; beş görsel kural oradaki README'dedir.
+* Renkler, boyutlar ve süreler [brand](https://github.com/HaleLinux/brand) deposundaki `tokens.json` dosyasından gelir; beş görsel kural oradaki README'dedir.
 
 ## Bu belgeler
 

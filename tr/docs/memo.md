@@ -3,7 +3,7 @@
 *[English](../../docs/memo.md) · [Genel bakış](../README.md)*
 
 Memo, Hale'nin yardımcısı. Kendi başına bir projedir (AGPL-3.0-or-later);
-[memo-package](https://github.com/Hale-Linux/memo-package) onu bir dizi yamayla Hale için derler. Kullanmak zorunda değilsin: Memo
+[memo-package](https://github.com/HaleLinux/memo-package) onu bir dizi yamayla Hale için derler. Kullanmak zorunda değilsin: Memo
 kapalıyken uygulamalar, dosyalar ve ayarlar her zamanki gibi çalışır.
 
 ## Neler yapabilir?

@@ -30,7 +30,7 @@ Sistem Türkçe ve İngilizce konuşur.
 ## Sürüm
 
 **0.2 beta.** Güncellemeler imzalıdır ve kendiliğinden gelir: [Güncellemeler ve imza](docs/updates.md). Her sürümde nelerin
-değiştiği [Releases](https://github.com/Hale-Linux/image/releases) sayfasında. Kurmadan önce dosyalarını yedekle.
+değiştiği [Releases](https://github.com/HaleLinux/image/releases) sayfasında. Kurmadan önce dosyalarını yedekle.
 
 ## Ne ister?
 
@@ -66,23 +66,23 @@ Bu depoda yalnızca belgeler var. Kod, konusuna göre ayrı depolarda durur; her
 
 | Depo | Ne işe yarar? |
 |---|---|
-| [image](https://github.com/Hale-Linux/image) | sistemin tarifi: Fedora'nın imaj tabanı ve özenle seçilmiş bir Plasma |
-| [core](https://github.com/Hale-Linux/core) | hizmetler: `haled`, `hale-session`, ilk açılış, `hale` komutu; parçalar arasındaki sözleşme de burada |
-| [desktop](https://github.com/Hale-Linux/desktop) | gökyüzü, çizgi, komut alanı, Akış, takvim |
-| [theme](https://github.com/Hale-Linux/theme) | renkler, pencere çerçeveleri, kilit ve çıkış ekranları, KDE ayarları |
-| [brand](https://github.com/Hale-Linux/brand) | görsel kurallar, logo, simgeler, duvar kâğıtları, sesler |
-| [ui](https://github.com/Hale-Linux/ui) | Hale'nin kendi ekranlarının çizim takımı; onay ekranı, giriş ekranı, parola penceresi |
-| [design](https://github.com/Hale-Linux/design) | kişinin tasarımı: uygular, güncellemelerde korur, geri alır |
-| [apps](https://github.com/Hale-Linux/apps) | Aktar, Yer Aç, Yedek, İlk Adımlar |
-| [center](https://github.com/Hale-Linux/center) | Hale Merkezi: durum, güncellemeler, Memo'nun yetkisi, geçmiş, rapor |
-| [boot](https://github.com/Hale-Linux/boot) | açılış ekranı, disk parolası, açılış menüsü |
-| [terminal](https://github.com/Hale-Linux/terminal) | Hale için ayarlanmış Alacritty ve fish |
-| [memo-package](https://github.com/Hale-Linux/memo-package) | Memo'yu imaja yerleştirir |
-| [guard](https://github.com/Hale-Linux/guard) | yardımcıyı çekirdeğin içinden izler |
-| [installer](https://github.com/Hale-Linux/installer) | kurulum programı: işi yapan motor ve ekranlar |
-| [iso](https://github.com/Hale-Linux/iso) | kurulum ortamı |
-| [tooling](https://github.com/Hale-Linux/tooling) | derleme makinesi, deneme makineleri |
-| [agents](https://github.com/Hale-Linux/agents) | yapay zekâ yardımcıları Hale üzerinde nasıl çalışır: kurallar, son durum, sürüm çıkarma |
+| [image](https://github.com/HaleLinux/image) | sistemin tarifi: Fedora'nın imaj tabanı ve özenle seçilmiş bir Plasma |
+| [core](https://github.com/HaleLinux/core) | hizmetler: `haled`, `hale-session`, ilk açılış, `hale` komutu; parçalar arasındaki sözleşme de burada |
+| [desktop](https://github.com/HaleLinux/desktop) | gökyüzü, çizgi, komut alanı, Akış, takvim |
+| [theme](https://github.com/HaleLinux/theme) | renkler, pencere çerçeveleri, kilit ve çıkış ekranları, KDE ayarları |
+| [brand](https://github.com/HaleLinux/brand) | görsel kurallar, logo, simgeler, duvar kâğıtları, sesler |
+| [ui](https://github.com/HaleLinux/ui) | Hale'nin kendi ekranlarının çizim takımı; onay ekranı, giriş ekranı, parola penceresi |
+| [design](https://github.com/HaleLinux/design) | kişinin tasarımı: uygular, güncellemelerde korur, geri alır |
+| [apps](https://github.com/HaleLinux/apps) | Aktar, Yer Aç, Yedek, İlk Adımlar |
+| [center](https://github.com/HaleLinux/center) | Hale Merkezi: durum, güncellemeler, Memo'nun yetkisi, geçmiş, rapor |
+| [boot](https://github.com/HaleLinux/boot) | açılış ekranı, disk parolası, açılış menüsü |
+| [terminal](https://github.com/HaleLinux/terminal) | Hale için ayarlanmış Alacritty ve fish |
+| [memo-package](https://github.com/HaleLinux/memo-package) | Memo'yu imaja yerleştirir |
+| [guard](https://github.com/HaleLinux/guard) | yardımcıyı çekirdeğin içinden izler |
+| [installer](https://github.com/HaleLinux/installer) | kurulum programı: işi yapan motor ve ekranlar |
+| [iso](https://github.com/HaleLinux/iso) | kurulum ortamı |
+| [tooling](https://github.com/HaleLinux/tooling) | derleme makinesi, deneme makineleri |
+| [agents](https://github.com/HaleLinux/agents) | yapay zekâ yardımcıları Hale üzerinde nasıl çalışır: kurallar, son durum, sürüm çıkarma |
 
 Depoların hepsi herkese açık.
 

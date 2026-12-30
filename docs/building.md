@@ -3,7 +3,7 @@
 *[Türkçe](../tr/docs/building.md) · [Overview](../README.md)*
 
 Four steps: prepare a machine, build the parts, make the image, make the medium. All scripts are in
-[tooling](https://github.com/Hale-Linux/tooling), folder `colab`.
+[tooling](https://github.com/HaleLinux/tooling), folder `colab`.
 
 ## The machine
 
@@ -29,7 +29,7 @@ As root in the terminal of the machine:
 
     mkdir -p /content/src && cd /content/src
     for name in tooling image iso brand core desktop ui theme boot terminal center guard memo-package design apps installer; do
-        git clone https://github.com/Hale-Linux/$name
+        git clone https://github.com/HaleLinux/$name
     done
     bash tooling/colab/setup.sh          # skopeo, proot, xorriso …
     bash tooling/colab/toolchains.sh     # Go, Rust, clang, Flutter

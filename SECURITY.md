@@ -38,7 +38,7 @@ The newest one. Corrections come as an update of the whole system.
 ## Reporting a problem
 
 Do not open an issue for a hole: everybody can read those. Report it in private instead, in the repository of the part, under *Security*,
-*Report a vulnerability*; if you do not know which one, take [hale](https://github.com/Hale-Linux/hale/security/advisories/new). Say what
+*Report a vulnerability*; if you do not know which one, take [hale](https://github.com/HaleLinux/hale/security/advisories/new). Say what
 somebody could do with it, in which version, and how to see it. Leave out passwords, keys and other people's data.
 
 Problems of Memo itself belong to its own project, problems of Fedora, KDE or an app to theirs. If you are not sure, tell us.

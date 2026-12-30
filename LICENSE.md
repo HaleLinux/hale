@@ -4,9 +4,9 @@
 
 | What | Licence | Full text |
 |---|---|---|
-| The code of Hale: the repositories of [Hale-Linux](https://github.com/Hale-Linux) | GPL-3.0-or-later | [GPL-3.0-or-later.txt](LICENSES/GPL-3.0-or-later.txt) |
-| The documents and pictures here and on the website, and the artwork in [brand](https://github.com/Hale-Linux/brand): logo, icons, wallpapers, sounds | CC BY-SA 4.0 | [CC-BY-SA-4.0.txt](LICENSES/CC-BY-SA-4.0.txt) |
-| Memo, and [memo-package](https://github.com/Hale-Linux/memo-package) with Hale's changes to it | AGPL-3.0-or-later | [AGPL-3.0-or-later.txt](LICENSES/AGPL-3.0-or-later.txt) |
+| The code of Hale: the repositories of [HaleLinux](https://github.com/HaleLinux) | GPL-3.0-or-later | [GPL-3.0-or-later.txt](LICENSES/GPL-3.0-or-later.txt) |
+| The documents and pictures here and on the website, and the artwork in [brand](https://github.com/HaleLinux/brand): logo, icons, wallpapers, sounds | CC BY-SA 4.0 | [CC-BY-SA-4.0.txt](LICENSES/CC-BY-SA-4.0.txt) |
+| Memo, and [memo-package](https://github.com/HaleLinux/memo-package) with Hale's changes to it | AGPL-3.0-or-later | [AGPL-3.0-or-later.txt](LICENSES/AGPL-3.0-or-later.txt) |
 
 Good to know:
 

@@ -35,19 +35,20 @@ What comes from where:
 
 All of Hale: its programs, the desktop, colours, settings, wallpapers, Memo, and an app that is new. Each of them has a layer of its
 own in the image. When only a setting has changed, only that small layer is fetched and not the rest of the system. The notes of each
-version are in the repository [image](https://github.com/Hale-Linux/image/releases).
+version are in the repository [image](https://github.com/HaleLinux/image/releases).
 
 The files in your home folder and the settings that you changed stay as they are.
 
 ## A new version
 
-For the people who work on Hale: **a tag is a release.** Push a tag like `v1.2.3` in any repository of Hale, or in Memo, and every
-installed Hale gets it.
+For the people who work on Hale: **a tag becomes a release.** Push a tag like `v1.2.3` in any repository of Hale, or in Memo, start
+the workflow *Clock*, and every installed Hale gets it.
 
     git tag -a v1.2.3 -m "What is new" && git push origin v1.2.3
+    gh workflow run clock.yml -R HaleLinux/image
 
-1. The workflow [Clock](https://github.com/Hale-Linux/image/actions/workflows/clock.yml) in `image` looks every ten minutes for a new tag and starts
-   [Release](https://github.com/Hale-Linux/image/actions/workflows/release.yml).
+1. The workflow [Clock](https://github.com/HaleLinux/image/actions/workflows/clock.yml) in `image` looks once for new tags and starts
+   [Release](https://github.com/HaleLinux/image/actions/workflows/release.yml).
 2. That one builds the image from the newest tags and tests it. In a virtual machine the new Hale has to start, and the published one has to take it as an
    update and start again. Then it is used as a person does: an old medium installs it, and an installed Hale takes it, in Hale Center and
    by itself.
@@ -55,15 +56,15 @@ installed Hale gets it.
 4. Computers find it within about an hour and fetch it by themselves, or at once with *Look for an update*. After the next restart it runs.
 
 Commits without a tag reach nobody. When something fails it is tried once more; if it fails again, nothing is published and an issue in `image` says
-why. After a week without a tag Hale is built anyway, for what Fedora has repaired in the meantime. No new medium is needed: the one that exists installs
+why. When the last release is a week old, *Clock* has Hale built without a new tag too, for what Fedora has repaired in the meantime. No new medium is needed: the one that exists installs
 the newest version.
 
 ## Signing
 
-The image lies at `ghcr.io/hale-linux/hale:45` and is signed with Hale's key.
+The image lies at `ghcr.io/halelinux/hale:45` and is signed with Hale's key.
 
-* The public key is `signing/hale.pub` in the repository [image](https://github.com/Hale-Linux/image), and part of the image. Whatever
-  comes from `ghcr.io/hale-linux` must carry this signature, or it is refused.
+* The public key is `signing/hale.pub` in the repository [image](https://github.com/HaleLinux/image), and part of the image. Whatever
+  comes from `ghcr.io/halelinux` must carry this signature, or it is refused.
 * A Hale that was built before 24 December 2026 does not know this rule and takes its first update without looking for a signature. The rule comes
   with it.
 * In the test, an image without a signature and one signed by a stranger were refused.

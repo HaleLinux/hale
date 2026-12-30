@@ -4,9 +4,9 @@
 
 | Ne | Lisans | Tam metin (İngilizce) |
 |---|---|---|
-| Hale'nin kodu: [Hale-Linux](https://github.com/Hale-Linux) depoları | GPL-3.0-or-later | [GPL-3.0-or-later.txt](../LICENSES/GPL-3.0-or-later.txt) |
-| Buradaki ve sitedeki belgeler ve resimler; [brand](https://github.com/Hale-Linux/brand) deposundaki logo, simgeler, duvar kâğıtları ve sesler | CC BY-SA 4.0 | [CC-BY-SA-4.0.txt](../LICENSES/CC-BY-SA-4.0.txt) |
-| Memo ve Hale'nin onda yaptığı değişikliklerle birlikte [memo-package](https://github.com/Hale-Linux/memo-package) | AGPL-3.0-or-later | [AGPL-3.0-or-later.txt](../LICENSES/AGPL-3.0-or-later.txt) |
+| Hale'nin kodu: [HaleLinux](https://github.com/HaleLinux) depoları | GPL-3.0-or-later | [GPL-3.0-or-later.txt](../LICENSES/GPL-3.0-or-later.txt) |
+| Buradaki ve sitedeki belgeler ve resimler; [brand](https://github.com/HaleLinux/brand) deposundaki logo, simgeler, duvar kâğıtları ve sesler | CC BY-SA 4.0 | [CC-BY-SA-4.0.txt](../LICENSES/CC-BY-SA-4.0.txt) |
+| Memo ve Hale'nin onda yaptığı değişikliklerle birlikte [memo-package](https://github.com/HaleLinux/memo-package) | AGPL-3.0-or-later | [AGPL-3.0-or-later.txt](../LICENSES/AGPL-3.0-or-later.txt) |
 
 Bilmekte yarar var:
 

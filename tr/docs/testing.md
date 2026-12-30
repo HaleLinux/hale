@@ -40,7 +40,7 @@ Makine boş belleğin yarısını alır (3 ile 8 GB arası), diski 40 GB'a kadar
 
     bash vm/test-install.sh -i ~/.cache/hale/iso/hale-full.iso PLAN.json -offline
 
-`PLAN.json`, sayfaların soracağı şeyleri içerir: [sözleşme, 5. bölüm](https://github.com/Hale-Linux/core/blob/main/CONTRACTS.md#5-installer). Kurulum
+`PLAN.json`, sayfaların soracağı şeyleri içerir: [sözleşme, 5. bölüm](https://github.com/HaleLinux/core/blob/main/CONTRACTS.md#5-installer). Kurulum
 bitince makine yalnızca diskten yeniden açılır ve denetimler için açık kalır. `-bios` ve `-secureboot` başka türden bir bilgisayar açar. Windows'luya benzeyen
 bir disk için `vm/windows-disk.sh` dosyasına bak.
 
@@ -49,7 +49,7 @@ bir disk için `vm/windows-disk.sh` dosyasına bak.
 Her sürüm yayımlanmadan önce bir diske kurulup açılır, yayındaki Hale onu güncelleme olarak alır, eski bir kurulum ortamı da onu bir insanın
 yapacağı gibi kurar: sayfa sayfa, başka bir sistemin yanına ve şifreli diske. [Güncellemeler ve imza](updates.md#yeni-bir-sürüm).
 
-Bitmiş bir kurulum ortamı GitHub'ın makinelerinde denenir, hiçbir şey yayımlanmaz: [image](https://github.com/Hale-Linux/image/actions/workflows/try.yml)
+Bitmiş bir kurulum ortamı GitHub'ın makinelerinde denenir, hiçbir şey yayımlanmaz: [image](https://github.com/HaleLinux/image/actions/workflows/try.yml)
 deposunda *Actions*, *Try*, *Run workflow*, kurulum ortamının adresiyle. İnternetsiz kurulup Hale Merkezi'nden güncellenir; internetle, sayfaları
 gezilerek, başka bir sistemin yanına, şifreli diske ve İngilizce kurulur; kurulu bir Hale de güncellemenin kendiliğinden gelmesini bekler. Her
 adımın resmi çalışmanın ekleri arasındadır.

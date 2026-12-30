@@ -3,7 +3,7 @@
 *[Türkçe](../tr/docs/architecture.md) · [Overview](../README.md)*
 
 This is the map. The exact interfaces are in one place only:
-[CONTRACTS.md](https://github.com/Hale-Linux/core/blob/main/CONTRACTS.md) in `core`.
+[CONTRACTS.md](https://github.com/HaleLinux/core/blob/main/CONTRACTS.md) in `core`.
 
 ## Layers
 

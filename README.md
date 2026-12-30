@@ -31,7 +31,7 @@ The system speaks Turkish and English.
 ## Version
 
 **0.2 beta.** Updates are signed and arrive by themselves: [Updates and signing](docs/updates.md). What is new in each version is
-under [Releases](https://github.com/Hale-Linux/image/releases). Back up your files before you install it.
+under [Releases](https://github.com/HaleLinux/image/releases). Back up your files before you install it.
 
 ## What it needs
 
@@ -67,23 +67,23 @@ This one holds documents only. The code is kept by subject; every repository bui
 
 | Repository | What it is |
 |---|---|
-| [image](https://github.com/Hale-Linux/image) | the recipe of the system: Fedora's bootable base and a hand-picked Plasma |
-| [core](https://github.com/Hale-Linux/core) | the services: `haled`, `hale-session`, the first start, the `hale` command; the contracts between all parts |
-| [desktop](https://github.com/Hale-Linux/desktop) | sky, strip, command field, activity, calendar |
-| [theme](https://github.com/Hale-Linux/theme) | colours, window frames, lock and logout screens, KDE's settings |
-| [brand](https://github.com/Hale-Linux/brand) | the visual rules, logo, icons, wallpapers, sounds |
-| [ui](https://github.com/Hale-Linux/ui) | the toolkit of Hale's own screens; approval screen, login screen, password window |
-| [design](https://github.com/Hale-Linux/design) | the design of a person: applies it, keeps it through updates, takes it back |
-| [apps](https://github.com/Hale-Linux/apps) | Send, Free Up Space, Backup, First Steps |
-| [center](https://github.com/Hale-Linux/center) | Hale Center: state, updates, Memo's rights, history, report |
-| [boot](https://github.com/Hale-Linux/boot) | boot screen, disk password, boot menu |
-| [terminal](https://github.com/Hale-Linux/terminal) | Alacritty and fish, set up for Hale |
-| [memo-package](https://github.com/Hale-Linux/memo-package) | puts Memo into the image |
-| [guard](https://github.com/Hale-Linux/guard) | watches the assistant from inside the kernel |
-| [installer](https://github.com/Hale-Linux/installer) | the installer: engine and screens |
-| [iso](https://github.com/Hale-Linux/iso) | the installation medium |
-| [tooling](https://github.com/Hale-Linux/tooling) | build machine, test machines |
-| [agents](https://github.com/Hale-Linux/agents) | how AI agents work on Hale: rules, state of things, releases |
+| [image](https://github.com/HaleLinux/image) | the recipe of the system: Fedora's bootable base and a hand-picked Plasma |
+| [core](https://github.com/HaleLinux/core) | the services: `haled`, `hale-session`, the first start, the `hale` command; the contracts between all parts |
+| [desktop](https://github.com/HaleLinux/desktop) | sky, strip, command field, activity, calendar |
+| [theme](https://github.com/HaleLinux/theme) | colours, window frames, lock and logout screens, KDE's settings |
+| [brand](https://github.com/HaleLinux/brand) | the visual rules, logo, icons, wallpapers, sounds |
+| [ui](https://github.com/HaleLinux/ui) | the toolkit of Hale's own screens; approval screen, login screen, password window |
+| [design](https://github.com/HaleLinux/design) | the design of a person: applies it, keeps it through updates, takes it back |
+| [apps](https://github.com/HaleLinux/apps) | Send, Free Up Space, Backup, First Steps |
+| [center](https://github.com/HaleLinux/center) | Hale Center: state, updates, Memo's rights, history, report |
+| [boot](https://github.com/HaleLinux/boot) | boot screen, disk password, boot menu |
+| [terminal](https://github.com/HaleLinux/terminal) | Alacritty and fish, set up for Hale |
+| [memo-package](https://github.com/HaleLinux/memo-package) | puts Memo into the image |
+| [guard](https://github.com/HaleLinux/guard) | watches the assistant from inside the kernel |
+| [installer](https://github.com/HaleLinux/installer) | the installer: engine and screens |
+| [iso](https://github.com/HaleLinux/iso) | the installation medium |
+| [tooling](https://github.com/HaleLinux/tooling) | build machine, test machines |
+| [agents](https://github.com/HaleLinux/agents) | how AI agents work on Hale: rules, state of things, releases |
 
 All of them are open to everybody.
 

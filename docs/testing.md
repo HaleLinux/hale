@@ -41,7 +41,7 @@ The machine gets half of the free memory, 3 to 8 GB, and a disk that grows up to
 
     bash vm/test-install.sh -i ~/.cache/hale/iso/hale-full.iso PLAN.json -offline
 
-`PLAN.json` holds what the pages would have asked: [contract, chapter 5](https://github.com/Hale-Linux/core/blob/main/CONTRACTS.md#5-installer).
+`PLAN.json` holds what the pages would have asked: [contract, chapter 5](https://github.com/HaleLinux/core/blob/main/CONTRACTS.md#5-installer).
 The medium installs, the machine restarts from the disk alone and stays on for checks. `-bios` and `-secureboot` start another
 kind of computer. For a disk with a Windows look-alike see `vm/windows-disk.sh`.
 
@@ -52,7 +52,7 @@ installs it as a person does, page by page, next to another system and on an enc
 [Updates and signing](updates.md#a-new-version).
 
 A finished medium is tried on GitHub's machines, without publishing anything: *Actions*, *Try*, *Run workflow* in the repository
-[image](https://github.com/Hale-Linux/image/actions/workflows/try.yml), with the address of the medium. It is installed without internet and then
+[image](https://github.com/HaleLinux/image/actions/workflows/try.yml), with the address of the medium. It is installed without internet and then
 updated in Hale Center; it is installed with internet, through its pages, next to another system, on an encrypted disk and in English; and an
 installed Hale waits until the update comes by itself. A picture of every step is among the artifacts of the run.
 

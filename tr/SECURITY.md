@@ -36,7 +36,7 @@ En yenisi. Düzeltmeler bütün sistemin güncellemesiyle gelir.
 ## Açık bildirmek
 
 Açığı kayıt (issue) olarak yazma, onları herkes okur. Özelden bildir: ilgili parçanın deposunda *Security*, *Report a vulnerability*. Hangi parça
-olduğunu bilmiyorsan [hale](https://github.com/Hale-Linux/hale/security/advisories/new) deposunu kullan. Bu açıkla ne yapılabileceğini, hangi sürümde
+olduğunu bilmiyorsan [hale](https://github.com/HaleLinux/hale/security/advisories/new) deposunu kullan. Bu açıkla ne yapılabileceğini, hangi sürümde
 olduğunu ve nasıl görüleceğini yaz. Parolaları, anahtarları ve başkalarının bilgilerini koyma.
 
 Memo'nun kendi sorunları Memo projesine, Fedora'nın, KDE'nin ya da bir uygulamanınkiler kendi projelerine aittir. Emin değilsen bize yaz.
