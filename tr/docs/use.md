@@ -9,12 +9,26 @@
 Parolanı yaz, Enter'a bas. Caps Lock açıksa alanın altında yazar; klavye düzeni sol altta durur. Bu ekran art arda üç kez açılamazsa
 yerine daha sade bir ekran gelir, yani kimse dışarıda kalmaz.
 
-## Çizgi
+## Masaüstü
 
-Her şey ekranın altındaki tek bir çizginin üzerinde durur: saat, komut alanı ve açık uygulamaların, ses ve ağ gibi küçük
-simgeler, en sağda da Akış.
+Üç tane var, istediğin zaman değiştirirsin: [Hale'yi kendine göre yapmak](design.md). Hepsinde aynı şeyler bulunur, yerleri
+değişir:
 
-Alanın başındaki halka durumu gösterir:
+| | Tan | Ada | Pano |
+|---|---|---|---|
+| Komut alanı | yandaki şeridin başında | sol üstteki halka ya da alttaki ilk simge | *Başlat* ya da yanındaki arama alanı |
+| Açık uygulamalar | şeridin alt bölümünde | ekranın altında | alttaki çubukta |
+| Saat ve takvim | şeridin en altında | sağ üstte | sağ altta |
+| Memo ve Akış | saatin üstünde | sağ üstte | saatin yanında |
+
+**Tan'daki işler.** Bir iş, kendi pencereleri olan ayrı bir masadır. *İşler*'in yanındaki **+** boş bir tane açar, karta tıklayınca
+oraya geçersin, kartın üzerindeki çarpı onu kapatır; pencereleri başka bir işe geçer.
+
+**Ada'daki ada** bir şarkı ya da Memo'nun bir işi başlayınca kısa süre büyür, fareyi üzerine getirince de açılır.
+
+Hale'yi 1.0'dan önce kurduysan ekranın altındaki çizgi duruyor; hepsi onun üzerinde.
+
+Halka her yerde durumu gösterir:
 
 | Halka | Sözü | |
 |---|---|---|
@@ -43,7 +57,7 @@ Hale'nin gece ve gündüz olmak üzere iki görünümü var; günün saatine gö
 | Meta+M | yan panel |
 | Meta+A | Akış |
 | Meta+C | takvim |
-| Meta+Alt+P | çizginin üzerinde Tab ya da oklarla gezinmek |
+| Meta+Alt+P | şeridin ya da çubuğun üzerinde Tab veya oklarla gezinmek |
 | Ctrl+Alt+Shift+Esc | onay ekranı |
 
 Yeni uygulamalar *Keşfet*'ten gelir. İstersen Memo'ya söyle: "VLC kur". Hale ile gelenler: [küçük uygulamalar](apps.md).
@@ -53,7 +67,7 @@ Cevap geldikten sonraki iki dakika içinde yazdığın soru aynı sohbette süre
 
 ## Yan panel: uzun uzun konuşmak
 
-**Meta+M** ekranın solunda Memo ile konuştuğun bir panel açar. Açık pencerelerin kullanılabilir kalır, **Esc** paneli kapatır.
+**Meta+M** ekranın yanında Memo ile konuştuğun bir panel açar. Açık pencerelerin kullanılabilir kalır, **Esc** paneli kapatır.
 
 * Sohbetlerin listede durur, birinden diğerine tıklayarak geçersin. Burada iki dakika kuralı yoktur.
 * Resim yapıştırabilir ya da sürükleyebilirsin.

@@ -2,26 +2,50 @@
 
 *[English](../../docs/design.md) · [Genel bakış](../README.md)*
 
-Renkleri, çizgiyi, pencereleri, terminali, yazı tiplerini ve kısayolları değiştirmek için ayar aramazsın. Ne istediğini söylersin.
+## Üç masaüstü
+
+Birini kurarken seçersin, istediğin zaman değiştirirsin: Hale Merkezi, *Görünüm*, tek tık. Her birinin açık ve koyu hâli, kendi
+duvar kâğıtları var.
+
+| | |
+|---|---|
+| **Tan** | Hale'nin kendi masaüstü; seçim yapmazsan bu gelir. Yandaki şeritte işlerin, uygulamaların, Memo ve saat durur; gün, gökyüzünde bir halka olarak ilerler. |
+| **Ada** | Mac'ten gelenler için: üstte bir çubuk, altta uygulamalar, çubuğun ortasında da çalan şarkıyı ve Memo'nun ne yaptığını gösteren bir ada. |
+| **Pano** | Windows'tan gelenler için: *Başlat* düğmesi, görev çubuğu, sağ altta saat, masaüstünde simgeler. |
+
+Pencereler, simgeler, *Ayarlar* ve Hale'nin kendi uygulamaları da onunla birlikte değişir. Dosyaların ve uygulamaların olduğu gibi
+kalır; Firefox gibi başkalarının uygulamaları kendi simgesini korur.
+
+**Denemek zarar vermez.** Küçük bir çubuk *Bunu kullan* mı, *Geri dön* mü diye sorar. Önceki masaüstün, kendi yaptığın bütün
+değişikliklerle birlikte saklanır ve tek tıkla geri gelir.
+
+**Hale'yi 1.0'dan önce kurduysan** güncelleme masaüstüne dokunmaz. Seninki listede *Ufuk* adıyla durur; yenilerin geldiğini
+bir kez bildirimle öğrenirsin.
+
+## Geri kalanı değiştirmek
+
+Renkler, pencereler, terminal, yazı tipleri ve kısayollar için ayar aramazsın. Ne istediğini söylersin.
 
 ## Söyleyerek
 
 Komut alanına ya da yan panele yaz:
 
-* "çizgiyi üste al, saatin yanında tarih de olsun"
+* "saatin yanında tarih de olsun"
 * "daha sıcak renkler istiyorum, terminal de uysun"
 * "tarayıcı Meta+B ile açılsın"
 
 ## Resim göstererek
 
 Beğendiğin bir masaüstünün ekran görüntüsünü yan panele (**Meta+M**) yapıştır ya da sürükle, "buna benzet" de. Memo resmin renklerini,
-çizgisini ve pencerelerini okur, Hale'de karşılığı olanı uygular. Resmi görebilen bir model gerekir. Sonuç birebir kopya olmaz;
+çubuklarını ve pencerelerini okur, Hale'de karşılığı olanı uygular. Resmi görebilen bir model gerekir. Sonuç birebir kopya olmaz;
 yapılamayan kısmı Memo söyler.
 
 ## Hazır tasarımlar
 
-Hale Merkezi, *Görünüm*: Lavanta, Plak, Kağıt, Cam, Fosfor, Kutup, Gün batımı ve Nane. Kendi tasarımını da adıyla
-saklayabilirsin.
+Hale Merkezi'nin *Görünüm* sayfasında iki liste yan yanadır: **Senin tasarımların** ve **Hale'nin temaları**. Hale'ninkiler yukarıdaki
+masaüstleri ve sekiz renk takımıdır: Lavanta, Plak, Kağıt, Cam, Fosfor, Kutup, Gün batımı ve Nane.
+
+Memo ile yaptığın bir tasarımı beğenince *Kaydet*'e basıp ad verirsin. Artık o da ötekiler gibi bir tık uzağındadır.
 
 ## Geri dönmek
 

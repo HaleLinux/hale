@@ -11,12 +11,26 @@ The pictures show the Turkish system. There, *Activity* is called *Akış* and *
 Type your password and press Enter. Below the field it says when Caps Lock is on; the keyboard layout is at the bottom left. If this screen
 ever fails three times in a row, a plainer one takes its place, so that nobody is locked out.
 
-## The line
+## The desktop
 
-Everything stands on one line at the bottom of the screen: the clock, the command field with your open apps, the
-small icons for sound and network, and *Activity*.
+There are three of them, and you can change between them at any time: [Making Hale your own](design.md). The same things are in each,
+in different places:
 
-The ring at the start of the field shows how things are:
+| | Tan | Ada | Pano |
+|---|---|---|---|
+| Command field | top of the strip at the side | the ring at the top left, or the first sign at the bottom | *Start*, or the search field beside it |
+| Open apps | lower part of the strip | bottom of the screen | the bar at the bottom |
+| Clock and calendar | bottom of the strip | top right | bottom right |
+| Memo and *Activity* | above the clock | top right | beside the clock |
+
+**Works in Tan.** A work is a set of windows of its own. The **+** beside *Work* begins an empty one, a click on a card leads to it,
+and the cross on a card closes it; its windows move to another one.
+
+**The island in Ada** grows for a moment when a song or a task of Memo begins, and whenever the pointer is on it.
+
+If you had Hale before 1.0, you still have the line at the bottom of the screen with all of this on it.
+
+The ring shows everywhere how things are:
 
 | Ring | Word | |
 |---|---|---|
@@ -44,7 +58,7 @@ Press **Meta** (the key with the Windows sign), or just type on the empty deskto
 | Meta+M | side panel |
 | Meta+A | Activity |
 | Meta+C | calendar |
-| Meta+Alt+P | walk along the line with Tab or the arrows |
+| Meta+Alt+P | walk along the strip or bar with Tab or the arrows |
 | Ctrl+Alt+Shift+Esc | approval screen |
 
 New apps come from *Discover*, or from Memo: "install VLC". Those that come with Hale: [the small apps](apps.md).
@@ -54,7 +68,7 @@ the word **continue**: "continue, and turn the sound down".
 
 ## The side panel: longer talks
 
-**Meta+M** opens a panel on the left in which you talk to Memo. Your open windows stay usable, and **Esc** closes it.
+**Meta+M** opens a panel at the side in which you talk to Memo. Your open windows stay usable, and **Esc** closes it.
 
 * Your chats are in a list, and a click changes between them. The two minutes do not matter here.
 * You can paste or drop pictures.

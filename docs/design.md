@@ -2,25 +2,50 @@
 
 *[Türkçe](../tr/docs/design.md) · [Overview](../README.md)*
 
-To change colours, the line, windows, the terminal, fonts and keys you do not look for settings. You say what you want.
+## Three desktops
+
+You choose one while installing, and change it whenever you like: Hale Center, *Look*, one click. Each has a light and a dark side
+and wallpapers of its own.
+
+| | |
+|---|---|
+| **Tan** | Hale's own, and what you get without choosing. A strip at the side holds your works, apps, Memo and the clock; the day passes as a ring in the sky. |
+| **Ada** | for people who come from a Mac: a bar at the top, apps at the bottom, and an island in the middle of the bar that shows the song that plays and what Memo does. |
+| **Pano** | for people who come from Windows: a start button, a taskbar, the clock at the bottom right, icons on the desktop. |
+
+Windows, icons, the *Settings* and Hale's own apps change along with it. Your files and apps stay as they are, and the icons of
+other people's apps, such as Firefox, keep their look.
+
+**Trying does no harm.** A small bar asks *Use this* or *Go back*. What you had before, with everything you changed yourself, is
+kept and comes back with one click.
+
+**If you had Hale before 1.0,** an update leaves your desktop as it is. It stays in the list as *Horizon*, and a
+notice tells you once that there are new ones.
+
+## Changing the rest
+
+For colours, windows, the terminal, fonts and keys you do not look for settings. You say what you want.
 
 ## By saying it
 
 Write into the command field or the side panel:
 
-* "move the line to the top and show the date beside the time"
+* "show the date beside the time"
 * "I want warmer colours, and the terminal should match"
 * "open the browser with Meta+B"
 
 ## By showing a picture
 
 Paste or drop a screenshot of a desktop you like into the side panel (**Meta+M**) and say "make it look like this". Memo reads
-the colours, the line and the windows from it and applies what Hale has an equivalent for. It needs a model that can see pictures.
+the colours, the bars and the windows from it and applies what Hale has an equivalent for. It needs a model that can see pictures.
 The result is not an exact copy; Memo says what was not possible.
 
 ## Ready designs
 
-Hale Center, *Look*: eight designs, from the pastel Lavanta to the green on black of Fosfor. You can keep your own under a name, too.
+Hale Center, *Look*, has two lists side by side: **Your designs** and **Hale's**. Hale's are the desktops above and eight sets of
+colours, from the pastel Lavanta to the green on black of Fosfor.
+
+When you like what you and Memo made, press *Save* and give it a name. From then on it is one click away, like the others.
 
 ## Going back
 
