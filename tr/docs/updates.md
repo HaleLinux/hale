@@ -30,6 +30,16 @@ Ne nereden gelir?
 | sistem, masaüstü, Hale'nin programları, Memo | imajla |
 | uygulamalar | Flathub'dan, *Keşfet* ile |
 
+## Hale 0.2.4 ya da daha eskisinden geçmek
+
+Hale 30 Aralık 2026'da yeni bir adrese taşındı. 0.2.4 ya da daha eski bir sürüm hâlâ eski adrese bakar; oraya artık bir şey gelmediği için
+güncellemeyi kendiliğinden bulamaz. Yeni adresi terminalde bir kez söyle, bitince bilgisayarı yeniden başlat:
+
+    sudo bootc switch ghcr.io/halelinux/hale:45
+
+Parolanı sorar. Dosyaların, ayarların ve uygulamaların durur, önceki sürüm de durur. 0.2.5'ten sonra güncellemeler yine kendiliğinden
+gelir. 0.2.3 ya da daha eski bir ISO ile kurulan Hale için de bu gerekir; sitedeki ISO için gerekmez.
+
 ## Ne değişirse gelir?
 
 Hale'nin her şeyi: programları, masaüstü, renkler, ayarlar, duvar kâğıtları, Memo ve yeni eklenen bir uygulama. Bunların her birinin imajda kendi

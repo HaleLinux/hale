@@ -31,6 +31,16 @@ What comes from where:
 | the system, the desktop, Hale's programs, Memo | the image |
 | applications | Flathub, through *Discover* |
 
+## From Hale 0.2.4 or older
+
+Hale moved to a new address on 30 December 2026. A computer with 0.2.4 or older still looks at the old one, where nothing comes any
+more, and finds no update by itself. Tell it the new address once, in the terminal, and restart when it is done:
+
+    sudo bootc switch ghcr.io/halelinux/hale:45
+
+It asks for your password. Your files, settings and applications stay, and so does the version before. From 0.2.5 on, updates come by
+themselves again. An ISO of 0.2.3 or older installs a Hale that needs this too; the one on the website does not.
+
 ## What comes as an update?
 
 All of Hale: its programs, the desktop, colours, settings, wallpapers, Memo, and an app that is new. Each of them has a layer of its
